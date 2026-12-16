@@ -27,6 +27,28 @@ with advance notice in the **Deprecations** section of releases.
 
 .. towncrier release notes start
 
+djapi-blog 0.3.10 (2026-12-16)
+==============================
+
+New features
+------------
+
+-  (`#590 <https://github.com/kevinbowen777/djapi-blog/issues/590>`_): Add support for Python 3.15
+
+-  (`#590 <https://github.com/kevinbowen777/djapi-blog/issues/590>`_): Upgrade Django to 6.1.4
+
+
+Security updated
+----------------
+
+-  (`#588 <https://github.com/kevinbowen777/djapi-blog/issues/588>`_): Rewrite GitHub actions with zizmor remediation
+
+
+Contributor-facing changes
+--------------------------
+
+-  (`#587 <https://github.com/kevinbowen777/djapi-blog/issues/587>`_): Upgrade BitBucket remote repo URL
+
 djapi-blog 0.3.9 (2026-11-04)
 =============================
 
